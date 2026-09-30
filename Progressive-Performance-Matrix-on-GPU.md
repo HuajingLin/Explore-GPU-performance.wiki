@@ -115,5 +115,15 @@ When executing a CUDA program for the first time, there may be some additional o
 Insert a "marker" into the execution queue of the GPU. When the GPU executes this mark in sequence, the event becomes completed; the CPU can wait for this status to know that the GPU has executed this point.   
 cudaEventSynchronize causes the CPU to block and wait until the GPU executes the specified Event.   
    
+## Sample output (Google Colab ,T4)
+```diff
+# ./build/v0_naive 1024
+=== V0 Naive GEMM ===
+M=1024 N=1024 K=1024
+  [verify] N > 512, skipping full CPU verification (too slow); suggest verifying correctness with a smaller scale separately
+  [bench] avg_time=5.180 ms, GFLOPS=414.54
+```
+   
+    
    
 ### [---------------------------------------- Next page ----------------------------------------](https://github.com/HuajingLin/gpu_perf/wiki/v1)
