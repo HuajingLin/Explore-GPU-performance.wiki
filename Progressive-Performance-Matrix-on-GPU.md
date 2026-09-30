@@ -91,7 +91,7 @@ So 16 × 16 = 256 threads, block becomes: 256/32=8 warps
    
 The important point is that the hardware scheduling unit is the warp, not the 16×16 geometric picture.
    
-GPU execution → SM → Warp → Threads    
+$\color{purple}{\text{GPU execution → SM → Warp → Threads}}$    
    
 So the matrix is linear in memory; the 2D/3D thread layout is mainly a convenient way to express how different threads correspond to logical elements of multidimensional data.
    
@@ -116,4 +116,4 @@ Insert a "marker" into the execution queue of the GPU. When the GPU executes thi
 cudaEventSynchronize causes the CPU to block and wait until the GPU executes the specified Event.   
    
    
-### [----------------------------------------Next page----------------------------------------](https://github.com/HuajingLin/gpu_perf/wiki/v1)
+### [---------------------------------------- Next page ----------------------------------------](https://github.com/HuajingLin/gpu_perf/wiki/v1)
