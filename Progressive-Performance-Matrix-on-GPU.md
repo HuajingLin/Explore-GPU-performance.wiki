@@ -67,7 +67,9 @@ dim3 grid((N + block.x - 1) / block.x, (M + block.y - 1) / block.y);
 - For 512 size matrix: (512+16-1)/16 = 527/16= 32
 ```
 ## 7. Conclusion:
-$\color{red}{\text{Construct a thread matrix corresponding to the data matrix.}}$   
+$\color{red}{\text{Construct a thread matrix corresponding to matrix C.}}$   
+Each thread corresponds to a single value in matrix C.    
+The calculation is performed by directly reading the corresponding row from matrix A and column from matrix B from main memory.   
 matrix data is linear in memory, but we can logically say it is 2D.   
 CUDA's 2D thread organization matches this logical structure nicely.    
 So 2D CUDA indexing is a programming abstraction, not a requirement imposed by the physical memory.   
